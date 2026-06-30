@@ -1,0 +1,14 @@
+{
+  "name": "claude-onramp",
+  "description": "Dave Mason's OnRamp — a warm, guided first day in Claude Code.",
+  "owner": {
+    "name": "Dave Mason"
+  },
+  "plugins": [
+    {
+      "name": "onramp",
+      "source": "./onramp",
+      "description": "A guided first-day onboarding for anyone new to (or intimidated by) Claude Code. Interviews you, writes your CLAUDE.md, finds and security-vets skills, builds you custom skills, and teaches you how to use it all."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "onramp",
+  "description": "A guided first-day onboarding for anyone new to (or intimidated by) Claude Code. Interviews you, writes your CLAUDE.md so Claude remembers you, finds and security-vets the best public skills for your needs, builds you your own custom skills, and teaches you in plain language how to use everything.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dave Mason"
+  },
+  "homepage": "https://github.com/lionstail18/claude-onramp",
+  "repository": "https://github.com/lionstail18/claude-onramp",
+  "license": "MIT"
+}
